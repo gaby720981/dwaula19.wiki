@@ -1,4 +1,4 @@
-Ética y Deontología Profesional:
+Caso práctico:
 
 1) Comenta y/o fundamenta: ¿consideras que se ha cometido alguna infracción o algún delito?.
 
