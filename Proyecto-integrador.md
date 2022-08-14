@@ -1,0 +1,1 @@
+Para poder llevar a cabo las actividades del proyecto integrador, realizamos un sorteo para dividirnos los items de los módulos Introducción a la Programación y Base de Datos, cada integrante fue responsable de cargar las resoluciones a su rama correspondiente en GitHub; para desarrollar el módulo de Ética, nos reunimos vía Meet y lo hicimos en conjunto. 
